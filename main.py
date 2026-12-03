@@ -16,7 +16,7 @@ from kivy.uix.textinput import TextInput
 from PIL import Image 
 
 # If Google retires this model name, change it here (see ai.google.dev/gemini-api-/docs/models)
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash"
 URL = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % MODEL
 PROMPT = (
     "This is a photo of handwritten or printed math on paper. It may be rotated, "
